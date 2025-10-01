@@ -1,0 +1,6 @@
+node_modules
+fulcro-template
+test-area
+.lsp
+.clj-kondo
+.idea
